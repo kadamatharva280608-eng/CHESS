@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight's Arena | Play Chess Online</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/CSS/style.css">
+    <script src="/JS/script.js"></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a class="brand" href="#home">
+                <span class="brand-mark">♞</span>
+                <span>Knight's<span class="brand-light">Arena</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#play">Play</a>
+                <a href="#features">Features</a>
+                <a href="#learn">Learn</a>
+                <a href="#community">Community</a>
+
+                <div class="mobile-actions">
+                    <button class="btn btn-outline login-btn">Log in</button>
+                    <button class="btn btn-primary signup-btn">Sign up</button>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <button class="btn btn-outline login-btn">Log in</button>
+                <button class="btn btn-primary signup-btn">Sign up</button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-glow glow-one"></div>
+            <div class="hero-glow glow-two"></div>
+
+            <div class="container hero-grid">
+
+                <div class="hero-copy">
+                    <span class="eyebrow">
+                        <span class="live-dot"></span>
+                        YOUR NEXT MOVE STARTS HERE
+                    </span>
+
+                    <h1>
+                        Make your move.<br>
+                        <span>Master the game.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Play chess online, sharpen your strategy and challenge
+                        a global community of players. Every great player
+                        starts with one move.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-large" id="playNowBtn">
+                            Play Now
+                            <i data-lucide="arrow-up-right"></i>
+                        </button>
+
+                        <a href="#features" class="btn btn-ghost btn-large">
+                            Explore features
+                            <i data-lucide="arrow-down"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-proof">
+                        <div class="avatar-stack">
+                            <span>♟</span>
+                            <span>♞</span>
+                            <span>♜</span>
+                            <span>+</span>
+                        </div>
+
+                        <div>
+                            <strong>One board. Endless possibilities.</strong>
+                            <small>Play • Learn • Improve</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chessboard Preview -->
+                <div class="hero-visual" id="play">
+
+                    <div class="visual-label">
+                        <span class="status-dot"></span>
+                        LIVE MATCH PREVIEW
+                    </div>
+
+                    <div class="board-frame">
+
+                        <div class="board-topline">
+                            <span>CASUAL MATCH</span>
+                            <span class="match-time">10:00 <small>+ 0</small></span>
+                        </div>
+
+                        <div class="chessboard" id="chessboard"></div>
+
+                        <div class="board-bottomline">
+                            <span class="player-piece">♚</span>
+                            <span>
+                                <strong>Guest Player</strong>
+                                <small>Ready to play</small>
+                            </span>
+                            <span class="rating">1200</span>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card">
+                        <span class="trophy">🏆</span>
+                        <span>
+                            <strong>Your journey begins</strong>
+                            <small>Make your first move today</small>
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="hero-bottom container">
+                <span>THINK AHEAD</span>
+                <span class="bottom-line"></span>
+                <span>PLAY BOLD</span>
+                <span class="bottom-line"></span>
+                <span>GET BETTER</span>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section" id="features">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">THE BOARD IS YOURS</span>
+                        <h2>Find your way to <span>greatness.</span></h2>
+                    </div>
+
+                    <p>
+                        Whether you're a beginner or a seasoned player,
+                        there's always a new way to grow your game.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card feature-green">
+                        <div class="feature-icon">
+                            <i data-lucide="swords"></i>
+                        </div>
+
+                        <span class="card-kicker">01 / COMPETE</span>
+                        <h3>Play Online</h3>
+
+                        <p>
+                            Challenge friends or get matched with players
+                            around the world. Your next rival is one click away.
+                        </p>
+
+                        <button class="text-link feature-action"
+                            data-feature="Play Online">
+                            Start a game
+                            <i data-lucide="arrow-up-right"></i>
+                        </button>
+
+                        <div class="card-art art-chess">♞</div>
+                    </article>
+
+                    <article class="feature-card feature-purple">
+                        <div class="feature-icon">
+                            <i data-lucide="brain"></i>
+                        </div>
+
+                        <span class="card-kicker">02 / THINK</span>
+                        <h3>Daily Puzzles</h3>
+
+                        <p>
+                            Put your tactics to the test with clever challenges
+                            that help you spot winning moves.
+                        </p>
+
+                        <button class="text-link feature-action"
+                            data-feature="Daily Puzzles">
+                            Solve a puzzle
+                            <i data-lucide="arrow-up-right"></i>
+                        </button>
+
+                        <div class="card-art art-puzzle">✦</div>
+                    </article>
+
+                    <article class="feature-card feature-orange" id="learn">
+                        <div class="feature-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+
+                        <span class="card-kicker">03 / IMPROVE</span>
+                        <h3>Learn Chess</h3>
+
+                        <p>
+                            Build confidence with bite-sized lessons,
+                            useful tips and guided practice.
+                        </p>
+
+                        <button class="text-link feature-action"
+                            data-feature="Chess Lessons">
+                            Explore lessons
+                            <i data-lucide="arrow-up-right"></i>
+                        </button>
+
+                        <div class="card-art art-learn">♗</div>
+                    </article>
+
+                    <article class="feature-card feature-blue">
+                        <div class="feature-icon">
+                            <i data-lucide="trophy"></i>
+                        </div>
+
+                        <span class="card-kicker">04 / ACHIEVE</span>
+                        <h3>Tournaments</h3>
+
+                        <p>
+                            Join the competition, track your progress
+                            and celebrate every milestone.
+                        </p>
+
+                        <button class="text-link feature-action"
+                            data-feature="Tournaments">
+                            View events
+                            <i data-lucide="arrow-up-right"></i>
+                        </button>
+
+                        <div class="card-art art-trophy">♛</div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="quote-section" id="community">
+            <div class="container quote-inner">
+
+                <div class="quote-symbol">“</div>
+
+                <div>
+                    <p class="quote-text">
+                        Chess is the gymnasium of the mind.
+                    </p>
+                    <span class="quote-author">— BLAISE PASCAL</span>
+                </div>
+
+                <div class="quote-side">
+                    A COMMUNITY<br>
+                    BUILT ON<br>
+                    <span>GOOD MOVES.</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call To Action -->
+        <section class="cta-section">
+            <div class="container cta-card">
+
+                <div class="cta-pattern">♞ ♜ ♝ ♛</div>
+
+                <div class="cta-content">
+                    <span class="eyebrow">YOUR FIRST MOVE AWAITS</span>
+
+                    <h2>
+                        Ready to take<br>
+                        your place at the board?
+                    </h2>
+
+                    <p>
+                        Create your free account and start your chess journey today.
+                    </p>
+
+                    <button class="btn btn-dark btn-large signup-btn">
+                        Create free account
+                        <i data-lucide="arrow-up-right"></i>
+                    </button>
+                </div>
+
+                <div class="cta-illustration">
+                    <div class="mini-board">
+                        <span>♜</span>
+                        <span>♞</span>
+                        <span>♝</span>
+                        <span>♛</span>
+                        <span>♚</span>
+                        <span>♝</span>
+                        <span>♞</span>
+                        <span>♜</span>
+                        <span>♟</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a class="brand" href="#home">
+                    <span class="brand-mark">♞</span>
+                    <span>Knight's<span class="brand-light">Arena</span></span>
+                </a>
+
+                <p>
+                    Think sharper. Play smarter.<br>
+                    Enjoy every move.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <strong>EXPLORE</strong>
+                <a href="#play">Play chess</a>
+                <a href="#features">Puzzles</a>
+                <a href="#learn">Lessons</a>
+            </div>
+
+            <div class="footer-column">
+                <strong>COMMUNITY</strong>
+                <a href="#community">About us</a>
+                <a href="#community">Tournaments</a>
+                <a href="#community">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <strong>FOLLOW THE GAME</strong>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" aria-label="Instagram">
+                        <i data-lucide="instagram"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/" aria-label="YouTube">
+                        <i data-lucide="youtube"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/" aria-label="Facebook">
+                        <i data-lucide="facebook"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 Knight's Arena. Created for educational purposes.</span>
+            <span>Made for players, by players.</span>
+        </div>
+    </footer>
+
+    <!-- Notification Message -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="/JS/script.js"></script>
+</body>
+</html>
